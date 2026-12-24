@@ -10,6 +10,12 @@ authors:
     orcid: "https://orcid.org/0009-0004-0726-3505"
 repository-code: https://github.com/mesut-ozdag/xbd-bda
 url: https://github.com/mesut-ozdag/xbd-bda
-license:
-  - MIT
-  - CC-BY-4.0
+version: "1.0.1"
+license: "CC-BY-4.0"
+abstract: >-
+  This replication package contains search strategies, screening decisions,
+  protocol codes, analysis scripts and derived results for a review of building
+  damage assessment with xBD/xView2. The CC BY 4.0 licence applies to the
+  original review tables, coding annotations and figures. The software is
+  licensed separately under the MIT licence (see LICENSE). Third-party
+  bibliographic metadata remain subject to the terms of their sources.
