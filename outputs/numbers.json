@@ -1,0 +1,516 @@
+{
+ "src": {
+  "scopus": 1281,
+  "wos": 575,
+  "openalex": 784,
+  "arxiv": 99,
+  "ieee": 91,
+  "acm": 26
+ },
+ "records": 2856,
+ "unique": 1556,
+ "primary": {
+  "scopus": 1279,
+  "openalex": 206,
+  "wos": 37,
+  "acm": 18,
+  "arxiv": 10,
+  "ieee": 6
+ },
+ "snow": 613,
+ "candidates": 2169,
+ "linked": 967,
+ "names": 281,
+ "decision": {
+  "not assessed": 374,
+  "included": 324,
+  "excluded": 269
+ },
+ "excl": {
+  "E7": 168,
+  "E2": 75,
+  "E4": 9,
+  "E5": 8,
+  "E1": 4,
+  "E6": 3,
+  "E3": 2
+ },
+ "snowlog": [
+  {
+   "round": 1,
+   "direction": "backward",
+   "frontier": 268,
+   "retrieved": 4370,
+   "resolved": 2699,
+   "new": 2688,
+   "new_topical": 304
+  },
+  {
+   "round": 1,
+   "direction": "forward",
+   "frontier": 268,
+   "retrieved": 2095,
+   "resolved": 2095,
+   "new": 1367,
+   "new_topical": 309
+  },
+  {
+   "round": 2,
+   "direction": "backward",
+   "frontier": 1,
+   "retrieved": 2,
+   "resolved": 0,
+   "new": 0,
+   "new_topical": 0
+  },
+  {
+   "round": 2,
+   "direction": "forward",
+   "frontier": 1,
+   "retrieved": 3,
+   "resolved": 3,
+   "new": 0,
+   "new_topical": 0
+  }
+ ],
+ "excl_docs": 103,
+ "excl_ft": 166,
+ "ft_total": 332,
+ "ft_uses": 166,
+ "hidden": {
+  "assessed": 237,
+  "use": 71,
+  "pct": 29.957805907172997,
+  "ci": [
+   24.48337678395379,
+   36.071610394341
+  ],
+  "not_assessed": 374,
+  "extrapolated": 112.042194092827,
+  "ext_ci": [
+   91.56782917198717,
+   134.90782287483535
+  ],
+  "share_missed_now": 21.91358024691358
+ },
+ "route": {
+  "database": 273,
+  "citation (Scopus)": 44,
+  "snowball forward": 4,
+  "snowball backward": 3
+ },
+ "inc": 324,
+ "inc_named": 253,
+ "year": {
+  "2020": 14,
+  "2021": 12,
+  "2022": 39,
+  "2023": 30,
+  "2024": 43,
+  "2025": 61,
+  "2026": 125
+ },
+ "venues": {
+  "arXiv": 32,
+  "Remote Sensing": 27,
+  "International Geoscience and Remote Sensing Symposium (IGARSS)  ": 18,
+  "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing": 12,
+  "IEEE Transactions on Geoscience and Remote Sensing": 11,
+  "International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences - ISPRS Archives": 7,
+  "Proceedings of SPIE - The International Society for Optical Engineering": 6,
+  "International Journal of Remote Sensing": 5,
+  "IEEE Computer Society Conference on Computer Vision and Pattern Recognition Workshops": 5,
+  "": 5,
+  "IEEE Access": 4,
+  "Scientific Reports": 4
+ },
+ "n_venues": 168,
+ "preprint": 33,
+ "early_n": 95,
+ "late_n": 229,
+ "themes": [
+  {
+   "group": "Method",
+   "item": "Transformer",
+   "n": 67,
+   "pct": 20.7,
+   "early_n": 10,
+   "early_pct": 10.5,
+   "late_n": 57,
+   "late_pct": 24.9,
+   "late_lo": 19.7,
+   "late_hi": 30.9
+  },
+  {
+   "group": "Method",
+   "item": "Siamese / two-stream",
+   "n": 60,
+   "pct": 18.5,
+   "early_n": 20,
+   "early_pct": 21.1,
+   "late_n": 40,
+   "late_pct": 17.5,
+   "late_lo": 13.1,
+   "late_hi": 22.9
+  },
+  {
+   "group": "Method",
+   "item": "Foundation or vision-language model",
+   "n": 61,
+   "pct": 18.8,
+   "early_n": 2,
+   "early_pct": 2.1,
+   "late_n": 59,
+   "late_pct": 25.8,
+   "late_lo": 20.5,
+   "late_hi": 31.8
+  },
+  {
+   "group": "Method",
+   "item": "Object detection",
+   "n": 31,
+   "pct": 9.6,
+   "early_n": 8,
+   "early_pct": 8.4,
+   "late_n": 23,
+   "late_pct": 10.0,
+   "late_lo": 6.8,
+   "late_hi": 14.6
+  },
+  {
+   "group": "Method",
+   "item": "Generative",
+   "n": 24,
+   "pct": 7.4,
+   "early_n": 8,
+   "early_pct": 8.4,
+   "late_n": 16,
+   "late_pct": 7.0,
+   "late_lo": 4.3,
+   "late_hi": 11.0
+  },
+  {
+   "group": "Method",
+   "item": "State-space (Mamba)",
+   "n": 16,
+   "pct": 4.9,
+   "early_n": 0,
+   "early_pct": 0.0,
+   "late_n": 16,
+   "late_pct": 7.0,
+   "late_lo": 4.3,
+   "late_hi": 11.0
+  },
+  {
+   "group": "Method",
+   "item": "Graph network",
+   "n": 6,
+   "pct": 1.9,
+   "early_n": 3,
+   "early_pct": 3.2,
+   "late_n": 3,
+   "late_pct": 1.3,
+   "late_lo": 0.4,
+   "late_hi": 3.8
+  },
+  {
+   "group": "Theme",
+   "item": "Cross-event or cross-region transfer",
+   "n": 88,
+   "pct": 27.2,
+   "early_n": 20,
+   "early_pct": 21.1,
+   "late_n": 68,
+   "late_pct": 29.7,
+   "late_lo": 24.2,
+   "late_hi": 35.9
+  },
+  {
+   "group": "Theme",
+   "item": "Lightweight or on-board",
+   "n": 55,
+   "pct": 17.0,
+   "early_n": 12,
+   "early_pct": 12.6,
+   "late_n": 43,
+   "late_pct": 18.8,
+   "late_lo": 14.2,
+   "late_hi": 24.3
+  },
+  {
+   "group": "Theme",
+   "item": "Label efficiency",
+   "n": 56,
+   "pct": 17.3,
+   "early_n": 20,
+   "early_pct": 21.1,
+   "late_n": 36,
+   "late_pct": 15.7,
+   "late_lo": 11.6,
+   "late_hi": 21.0
+  },
+  {
+   "group": "Theme",
+   "item": "Class imbalance",
+   "n": 41,
+   "pct": 12.7,
+   "early_n": 9,
+   "early_pct": 9.5,
+   "late_n": 32,
+   "late_pct": 14.0,
+   "late_lo": 10.1,
+   "late_hi": 19.1
+  },
+  {
+   "group": "Theme",
+   "item": "Multi-sensor",
+   "n": 35,
+   "pct": 10.8,
+   "early_n": 4,
+   "early_pct": 4.2,
+   "late_n": 31,
+   "late_pct": 13.5,
+   "late_lo": 9.7,
+   "late_hi": 18.6
+  },
+  {
+   "group": "Theme",
+   "item": "Uncertainty or calibration",
+   "n": 16,
+   "pct": 4.9,
+   "early_n": 1,
+   "early_pct": 1.1,
+   "late_n": 15,
+   "late_pct": 6.6,
+   "late_lo": 4.0,
+   "late_hi": 10.5
+  },
+  {
+   "group": "Theme",
+   "item": "Explainability",
+   "n": 16,
+   "pct": 4.9,
+   "early_n": 2,
+   "early_pct": 2.1,
+   "late_n": 14,
+   "late_pct": 6.1,
+   "late_lo": 3.7,
+   "late_hi": 10.0
+  },
+  {
+   "group": "Theme",
+   "item": "Bias, shortcut or label quality",
+   "n": 13,
+   "pct": 4.0,
+   "early_n": 2,
+   "early_pct": 2.1,
+   "late_n": 11,
+   "late_pct": 4.8,
+   "late_lo": 2.7,
+   "late_hi": 8.4
+  }
+ ],
+ "audit": [
+  {
+   "item": "Links to own code or data",
+   "key": "code",
+   "k": 46,
+   "n": 166,
+   "pct": 27.7,
+   "lo": 21.5,
+   "hi": 35.0,
+   "early": 16.9,
+   "late": 33.6
+  },
+  {
+   "item": "Tests on damage imagery outside xBD",
+   "key": "external_test",
+   "k": 36,
+   "n": 166,
+   "pct": 21.7,
+   "lo": 16.1,
+   "hi": 28.6,
+   "early": 22.0,
+   "late": 21.5
+  },
+  {
+   "item": "Repeated runs, cross-validation or intervals",
+   "key": "repeats",
+   "k": 32,
+   "n": 166,
+   "pct": 19.3,
+   "lo": 14.0,
+   "hi": 25.9,
+   "early": 11.9,
+   "late": 23.4
+  },
+  {
+   "item": "Holds out whole disaster events",
+   "key": "event_holdout",
+   "k": 25,
+   "n": 166,
+   "pct": 15.1,
+   "lo": 10.4,
+   "hi": 21.3,
+   "early": 13.6,
+   "late": 15.9
+  },
+  {
+   "item": "Guards against or discusses train\u2013test dependence",
+   "key": "leakage_ack",
+   "k": 21,
+   "n": 166,
+   "pct": 12.7,
+   "lo": 8.4,
+   "hi": 18.6,
+   "early": 11.9,
+   "late": 13.1
+  },
+  {
+   "item": "Quantifies predictive uncertainty",
+   "key": "uncertainty",
+   "k": 5,
+   "n": 166,
+   "pct": 3.0,
+   "lo": 1.3,
+   "hi": 6.9,
+   "early": 1.7,
+   "late": 3.7
+  },
+  {
+   "item": "Measures calibration",
+   "key": "calibration",
+   "k": 2,
+   "n": 166,
+   "pct": 1.2,
+   "lo": 0.3,
+   "hi": 4.3,
+   "early": 0.0,
+   "late": 1.9
+  }
+ ],
+ "split": {
+  "other": 42,
+  "official": 39,
+  "random": 31,
+  "nr": 30,
+  "event": 24
+ },
+ "audit_named": 95,
+ "bench_n": 94,
+ "both_ev_rep": 10,
+ "all3": 2,
+ "exposure": [
+  {
+   "protocol": "Official test vs train",
+   "test_tiles": 933,
+   "overlap >5%": 9.5,
+   "adjacent (gap <=25 m)": 90.4,
+   "within 500 m": 96.4,
+   "within 1 km": 98.0
+  },
+  {
+   "protocol": "Official holdout vs train",
+   "test_tiles": 933,
+   "overlap >5%": 8.5,
+   "adjacent (gap <=25 m)": 90.4,
+   "within 500 m": 95.9,
+   "within 1 km": 98.4
+  },
+  {
+   "protocol": "Random 90/10 tile split, mean of 200 draws",
+   "test_tiles": 1103,
+   "overlap >5%": 13.4,
+   "adjacent (gap <=25 m)": 97.3,
+   "within 500 m": 99.0,
+   "within 1 km": 99.5
+  },
+  {
+   "protocol": "Random 80/20 tile split, mean of 200 draws",
+   "test_tiles": 2207,
+   "overlap >5%": 12.7,
+   "adjacent (gap <=25 m)": 96.8,
+   "within 500 m": 98.7,
+   "within 1 km": 99.4
+  },
+  {
+   "protocol": "Official test vs train + tier 3",
+   "test_tiles": 933,
+   "overlap >5%": 23.0,
+   "adjacent (gap <=25 m)": 90.4,
+   "within 500 m": 96.4,
+   "within 1 km": 98.0
+  },
+  {
+   "protocol": "Official holdout vs train + tier 3",
+   "test_tiles": 933,
+   "overlap >5%": 21.5,
+   "adjacent (gap <=25 m)": 90.5,
+   "within 500 m": 95.9,
+   "within 1 km": 98.4
+  }
+ ],
+ "cross": [
+  {
+   "event_a": "socal-fire",
+   "event_b": "woolsey-fire",
+   "tiles_a": 1403,
+   "tiles_b": 878,
+   "a_overlapping": 731,
+   "b_overlapping": 726,
+   "a_gt50": 725,
+   "b_gt50": 725,
+   "max_overlap": 1.0
+  }
+ ],
+ "geo": {
+  "pairs": 11034,
+  "one_km2": 2449.937,
+  "both_km2": 4899.874,
+  "unique_km2": 2354.8230000000003,
+  "gsd_min": 0.445,
+  "gsd_max": 0.498,
+  "usa": 51.9394598513685,
+  "haz": {
+   "Earthquake": [
+    193,
+    1
+   ],
+   "Fire": [
+    6372,
+    5
+   ],
+   "Flood": [
+    1064,
+    2
+   ],
+   "Tsunami": [
+    344,
+    2
+   ],
+   "Volcanic eruption": [
+    319,
+    2
+   ],
+   "Wind": [
+    2742,
+    7
+   ]
+  }
+ },
+ "venues_exact": {
+  "Remote Sensing": 27,
+  "arXiv": 32,
+  "IGARSS": 18,
+  "JSTARS": 12,
+  "TGRS": 11,
+  "IJRS": 5
+ },
+ "hidden_route": {
+  "citation (Scopus)": 39,
+  "database": 25,
+  "snowball forward": 4,
+  "snowball backward": 3
+ },
+ "gsd_med": 0.458
+}

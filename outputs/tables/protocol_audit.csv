@@ -1,0 +1,8 @@
+item,key,k,n,pct,lo,hi,early,late
+Links to own code or data,code,46,166,27.7,21.5,35.0,16.9,33.6
+Tests on damage imagery outside xBD,external_test,36,166,21.7,16.1,28.6,22.0,21.5
+"Repeated runs, cross-validation or intervals",repeats,32,166,19.3,14.0,25.9,11.9,23.4
+Holds out whole disaster events,event_holdout,25,166,15.1,10.4,21.3,13.6,15.9
+Guards against or discusses train–test dependence,leakage_ack,21,166,12.7,8.4,18.6,11.9,13.1
+Quantifies predictive uncertainty,uncertainty,5,166,3.0,1.3,6.9,1.7,3.7
+Measures calibration,calibration,2,166,1.2,0.3,4.3,0.0,1.9

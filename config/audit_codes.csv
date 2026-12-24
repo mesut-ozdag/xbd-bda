@@ -1,0 +1,333 @@
+rid,uses_xbd,split,event_holdout,external_test,repeats,calibration,uncertainty,code,leakage_ack,basis
+R0006,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0012,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0014,1,official,0,0,0,0,0,1,0,full text read (evidence passages)
+R0015,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0022,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R0024,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R0034,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0035,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0038,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0039,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0040,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0044,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0046,1,other,0,0,1,0,0,0,0,full text read (evidence passages)
+R0048,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0049,0,,,,,,,,,full text read (evidence passages)
+R0051,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0053,0,,,,,,,,,full text read (evidence passages)
+R0056,1,other,0,0,1,0,0,0,0,full text read (evidence passages)
+R0059,1,nr,0,0,1,0,0,1,1,full text read (evidence passages)
+R0060,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0064,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0065,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0067,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0070,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0076,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0078,1,nr,0,0,1,0,0,0,0,full text read (evidence passages)
+R0079,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0080,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0081,0,,,,,,,,,full text read (evidence passages)
+R0083,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0099,0,,,,,,,,,full text read (evidence passages)
+R0100,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0103,1,official,0,0,1,0,0,0,0,full text read (evidence passages)
+R0107,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0108,0,,,,,,,,,full text read (evidence passages)
+R0112,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0113,1,nr,0,0,0,0,0,1,0,full text read (evidence passages)
+R0120,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R0121,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0131,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0133,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0134,1,official,0,0,0,0,0,1,0,full text read (evidence passages)
+R0136,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0139,0,,,,,,,,,full text read (evidence passages)
+R0142,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0149,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R0154,0,,,,,,,,,full text read (evidence passages)
+R0158,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0161,0,,,,,,,,,full text read (evidence passages)
+R0166,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0168,1,other,0,1,0,0,0,0,0,full text read (evidence passages)
+R0169,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0178,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0182,1,event,1,0,0,0,0,0,0,full text read (evidence passages)
+R0192,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0198,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0199,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0203,1,event,1,0,0,0,0,0,0,full text read (evidence passages)
+R0214,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0217,1,event,1,0,0,0,0,1,0,full text read (evidence passages)
+R0250,1,random,0,1,0,0,0,0,0,full text read (evidence passages)
+R0251,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0261,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0271,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0277,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0279,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0286,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0298,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0302,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0304,1,random,0,0,0,0,0,0,1,full text read (evidence passages)
+R0327,0,,,,,,,,,full text read (evidence passages)
+R0328,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0329,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0331,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0334,1,other,0,1,0,0,0,0,0,full text read (evidence passages)
+R0335,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0341,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0343,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0344,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0345,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0347,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0349,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0352,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0356,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0360,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0364,1,nr,0,0,0,0,0,1,0,full text read (evidence passages)
+R0366,1,other,0,1,1,0,0,0,0,full text read (evidence passages)
+R0367,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0370,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0371,0,,,,,,,,,full text read (evidence passages)
+R0375,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0376,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0377,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0379,0,,,,,,,,,full text read (evidence passages)
+R0380,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R0389,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0390,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0391,1,random,0,0,0,0,0,1,0,full text read (evidence passages)
+R0393,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0398,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0399,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0400,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0402,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0403,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0408,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0409,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0410,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0411,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0413,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0414,0,,,,,,,,,full text read (evidence passages)
+R0415,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0420,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0422,1,nr,0,0,0,0,0,1,0,full text read (evidence passages)
+R0423,0,,,,,,,,,full text read (evidence passages)
+R0424,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0425,0,,,,,,,,,full text read (evidence passages)
+R0429,1,nr,0,0,0,0,1,0,0,full text read (evidence passages)
+R0434,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0435,0,,,,,,,,,full text read (evidence passages)
+R0437,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0443,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0445,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0446,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0449,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R0453,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0454,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R0456,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0459,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0461,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0462,0,,,,,,,,,full text read (evidence passages)
+R0466,1,other,0,1,1,0,0,0,0,full text read (evidence passages)
+R0468,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0473,0,,,,,,,,,full text read (evidence passages)
+R0475,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0476,0,,,,,,,,,full text read (evidence passages)
+R0477,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0479,1,other,0,1,0,0,1,0,0,full text read (evidence passages)
+R0484,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0485,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0486,1,event,1,0,0,0,0,0,0,full text read (evidence passages)
+R0487,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R0499,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0500,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0501,0,,,,,,,,,full text read (evidence passages)
+R0511,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0514,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0519,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0520,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0521,0,,,,,,,,,full text read (evidence passages)
+R0522,1,random,0,1,0,0,1,0,0,full text read (evidence passages)
+R0526,1,other,0,1,0,0,0,1,0,full text read (evidence passages)
+R0529,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0530,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0534,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0536,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0539,1,other,0,1,0,0,0,1,0,full text read (evidence passages)
+R0541,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0546,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0551,0,,,,,,,,,full text read (evidence passages)
+R0556,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R0558,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0562,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0568,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0577,0,,,,,,,,,full text read (evidence passages)
+R0579,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0581,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0584,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0586,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0590,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0592,0,,,,,,,,,full text read (evidence passages)
+R0595,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0596,0,,,,,,,,,full text read (evidence passages)
+R0597,0,,,,,,,,,full text read (evidence passages)
+R0600,0,,,,,,,,,full text read (evidence passages)
+R0602,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0620,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0621,1,random,0,0,0,0,0,1,0,full text read (evidence passages)
+R0624,0,,,,,,,,,full text read (evidence passages)
+R0630,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0631,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R0632,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R0635,1,other,0,0,1,0,0,1,0,full text read (evidence passages)
+R0646,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R0655,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0676,0,,,,,,,,,full text read (evidence passages)
+R0681,1,other,0,1,0,0,0,0,0,full text read (evidence passages)
+R0691,1,other,0,1,1,0,0,0,1,full text read (evidence passages)
+R0705,1,nr,0,0,1,0,0,1,0,full text read (evidence passages)
+R0707,1,nr,0,0,0,0,0,1,0,full text read (evidence passages)
+R0708,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0727,1,event,1,1,0,0,0,0,0,full text read (evidence passages)
+R0732,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0737,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R0741,1,official,0,0,0,0,0,1,0,full text read (evidence passages)
+R0743,1,official,0,1,0,0,0,1,0,full text read (evidence passages)
+R0752,0,,,,,,,,,full text read (evidence passages)
+R0755,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0772,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0782,1,event,1,1,0,0,0,0,1,full text read (evidence passages)
+R0786,1,event,1,0,0,0,0,0,0,full text read (evidence passages)
+R0805,1,event,1,0,1,0,0,1,1,full text read (evidence passages)
+R0835,1,random,0,1,0,0,0,1,0,full text read (evidence passages)
+R0845,1,event,1,0,0,0,0,0,0,full text read (evidence passages)
+R0855,0,,,,,,,,,full text read (evidence passages)
+R0864,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0867,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0872,1,event,1,0,0,0,0,1,0,full text read (evidence passages)
+R0880,1,random,0,0,1,0,0,0,0,full text read (evidence passages)
+R0881,1,event,1,0,1,0,0,1,1,full text read (evidence passages)
+R0889,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0892,1,random,0,1,1,0,0,0,0,full text read (evidence passages)
+R0897,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0902,1,other,0,1,0,0,0,1,0,full text read (evidence passages)
+R0908,1,official,0,1,0,0,0,0,0,full text read (evidence passages)
+R0911,1,nr,0,0,0,0,0,0,1,full text read (evidence passages)
+R0916,0,,,,,,,,,full text read (evidence passages)
+R0919,1,other,0,1,0,0,0,0,0,full text read (evidence passages)
+R0922,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R0923,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0932,0,,,,,,,,,full text read (evidence passages)
+R0940,1,random,0,1,0,0,0,0,0,full text read (evidence passages)
+R0953,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R0965,1,other,0,1,0,0,0,0,0,full text read (evidence passages)
+R0984,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R0988,1,official,0,1,0,0,0,0,1,full text read (evidence passages)
+R0993,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R0999,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R1023,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1025,1,official,0,1,0,0,0,0,0,full text read (evidence passages)
+R1027,1,event,1,0,0,0,0,0,1,full text read (evidence passages)
+R1029,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R1032,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R1038,0,,,,,,,,,full text read (evidence passages)
+R1040,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1041,1,event,1,0,1,0,0,0,1,full text read (evidence passages)
+R1042,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1056,1,event,1,0,0,0,0,0,0,full text read (evidence passages)
+R1057,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1059,1,nr,0,1,0,0,0,0,0,full text read (evidence passages)
+R1075,1,official,0,0,0,0,0,1,0,full text read (evidence passages)
+R1078,1,random,0,0,1,0,0,0,0,full text read (evidence passages)
+R1080,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1090,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R1136,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1138,1,nr,0,1,0,0,0,0,0,full text read (evidence passages)
+R1139,1,official,0,1,1,1,0,0,0,full text read (evidence passages)
+R1156,1,official,0,1,0,0,0,1,0,full text read (evidence passages)
+R1163,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R1166,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1170,0,,,,,,,,,full text read (evidence passages)
+R1171,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1181,1,other,0,1,0,0,0,0,0,full text read (evidence passages)
+R1189,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R1196,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+R1203,1,nr,0,0,0,0,0,1,0,full text read (evidence passages)
+R1205,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1208,1,random,0,0,1,0,0,0,0,full text read (evidence passages)
+R1216,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1217,0,,,,,,,,,full text read (evidence passages)
+R1219,1,event,1,1,1,0,0,1,0,full text read (evidence passages)
+R1221,0,,,,,,,,,full text read (evidence passages)
+R1256,0,,,,,,,,,full text read (evidence passages)
+R1257,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1258,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R1265,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R1315,1,event,1,1,1,0,0,0,1,full text read (evidence passages)
+R1342,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R1346,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R1350,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+R1351,1,event,1,1,1,0,0,0,0,full text read (evidence passages)
+R1356,1,random,0,0,1,0,0,0,0,full text read (evidence passages)
+R1363,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R1364,1,event,1,0,1,0,0,1,1,full text read (evidence passages)
+R1380,1,official,0,1,0,0,0,0,0,full text read (evidence passages)
+R1382,0,,,,,,,,,full text read (evidence passages)
+R1387,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R1389,0,,,,,,,,,full text read (evidence passages)
+R1392,1,event,1,0,1,0,1,0,1,full text read (evidence passages)
+R1399,0,,,,,,,,,full text read (evidence passages)
+R1411,1,official,0,0,1,0,0,0,0,full text read (evidence passages)
+R1412,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R1413,1,other,0,0,1,0,0,0,0,full text read (evidence passages)
+R1416,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R1425,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+R1435,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1453,1,official,0,1,0,0,0,1,0,full text read (evidence passages)
+R1461,1,event,1,0,0,0,0,0,1,full text read (evidence passages)
+R1462,1,event,1,0,1,1,1,0,1,full text read (evidence passages)
+R1464,1,nr,0,0,0,0,0,0,0,full text read (evidence passages)
+R1466,1,official,0,0,0,0,0,1,0,full text read (evidence passages)
+R1467,1,other,0,0,0,0,0,0,1,full text read (evidence passages)
+R1472,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1478,1,event,1,0,1,0,0,1,1,full text read (evidence passages)
+R1482,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1483,1,official,0,1,0,0,0,1,0,full text read (evidence passages)
+R1484,1,official,0,0,0,0,0,1,0,full text read (evidence passages)
+R1487,1,official,0,0,1,0,0,1,0,full text read (evidence passages)
+R1489,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R1490,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R1495,1,random,0,0,0,0,0,1,0,full text read (evidence passages)
+R1499,1,random,0,0,0,0,0,0,0,full text read (evidence passages)
+R1501,1,random,0,0,0,0,0,0,1,full text read (evidence passages)
+R1502,1,official,0,0,1,0,0,0,0,full text read (evidence passages)
+R1504,1,official,0,0,0,0,0,0,0,full text read (evidence passages)
+R1506,1,official,0,1,0,0,0,0,0,full text read (evidence passages)
+R1525,1,official,0,0,0,0,0,0,1,full text read (evidence passages)
+R1528,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R1539,1,other,0,1,1,0,0,0,0,full text read (evidence passages)
+R1553,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+R1554,1,event,1,0,0,0,0,1,1,full text read (evidence passages)
+S0002,1,random,0,0,1,0,0,0,0,full text read (evidence passages)
+S0120,1,official,0,0,0,0,0,1,1,full text read (evidence passages)
+S0296,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+S0300,0,,,,,,,,,full text read (evidence passages)
+S0317,0,,,,,,,,,full text read (evidence passages)
+S0425,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+S0435,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+S0468,1,other,1,0,0,0,0,0,0,full text read (evidence passages)
+S0471,0,,,,,,,,,full text read (evidence passages)
+S0583,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+S0584,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+S0587,0,,,,,,,,,full text read (evidence passages)
+S0590,1,other,0,0,0,0,0,0,0,full text read (evidence passages)
+S0591,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+S0592,1,other,0,0,0,0,0,1,0,full text read (evidence passages)
+S0595,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+S0599,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+S0602,0,,,,,,,,,full text read (evidence passages)
+S0605,0,,,,,,,,,full text: 0 mention(s) of xBD outside the references
+S0607,0,,,,,,,,,full text: 1 mention(s) of xBD outside the references
+S0608,0,,,,,,,,,full text read (evidence passages)
+S0609,1,event,1,0,0,0,0,1,0,full text read (evidence passages)

@@ -1,0 +1,10 @@
+study,within,heldout,metric,rid,source,test
+Gupta and Shah (2021)|RescueNet,0.66,0.50,xView2 score,R0203,"Table III; as compared in R1554 Table 2",Tier 1 validation tiles vs Tier 3 events
+Benson and Ecker (2020)|two-stream ResNet-50 (a),0.74,0.44,xView2 score,R1554,Table 2,Tier 1 validation tiles vs Tier 3 events
+Benson and Ecker (2020)|Dual-HRNet (a),0.75,0.61,xView2 score,R1554,Table 2,Tier 1 validation tiles vs Tier 3 events
+Benson and Ecker (2020)|two-stream ResNet-50 (b),0.74,0.60,xView2 score,R1554,Table 3,Mean of three event folds
+Benson and Ecker (2020)|Dual-HRNet (b),0.73,0.67,xView2 score,R1554,Table 3,Mean of three event folds
+Shibli et al. (2026)|frozen foundation embeddings,0.807,0.638,Balanced accuracy,R1364,"Abstract and Table 1",Random tile split vs leave one event out
+Dietrich et al. (2026)|U-Net on Sentinel-1 and -2,0.761,0.710,Composite F1,R0805,xBD-S12 results table,xView2 split vs event-based split
+Dietrich et al. (2026)|Prithvi on Sentinel-1 and -2,0.764,0.634,Composite F1,R0805,xBD-S12 foundation-model table,xView2 split vs event-based split
+Dietrich et al. (2026)|DOFA on Sentinel-1 and -2,0.723,0.533,Composite F1,R0805,xBD-S12 foundation-model table,xView2 split vs event-based split

@@ -1,0 +1,16 @@
+rid,approach,subset,overall,loc,damage,note
+R1488,ResNet-50 baseline,Holdout,0.265,0.80,0.03,
+R1484,Multi-temporal fusion,Test,0.738,0.835,0.697,
+R1554,Two-stream ResNet-50,Holdout,0.77,0.83,0.75,
+R1554,Dual-HRNet (retrained),Holdout,0.78,0.87,0.74,
+R1554,xView2 winning ensemble,Holdout,0.81,0.86,0.79,ensemble
+R1478,xView2 winning ensemble,Official,0.804,0.862,0.779,ensemble of 12 networks
+R1478,ResNet-34 from the winning solution,Official,0.789,0.858,0.759,best seed
+R1478,"Same network, rerun by the authors",Official,0.770,0.854,0.734,single seed
+R1025,U-Net variants with attention,Test,0.792,,,fusion of several networks
+R1029,BDANet,Test,0.806,0.864,0.782,as quoted by Kaur et al. (2023)
+R1032,DamFormer,Holdout,0.770,0.869,0.728,
+R0083,Change3D,Not stated,0.794,0.857,0.767,
+R0741,MambaBDA-Base,Official,0.814,0.874,0.788,
+R1483,oWaveSiam-SAM,Holdout,0.829,0.927,0.780,preprint
+R1502,"EliA, vision–language agent without training",Test,0.559,0.751,,preprint

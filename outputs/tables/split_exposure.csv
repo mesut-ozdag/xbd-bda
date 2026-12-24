@@ -1,0 +1,7 @@
+protocol,test_tiles,overlap >5%,adjacent (gap <=25 m),within 500 m,within 1 km
+Official test vs train,933,9.5391,90.3537,96.3558,97.9636
+Official holdout vs train,933,8.4673,90.3537,95.9271,98.3923
+"Random 90/10 tile split, mean of 200 draws",1103,13.4328,97.3446,98.9601,99.5310
+"Random 80/20 tile split, mean of 200 draws",2207,12.6620,96.8184,98.7443,99.4481
+Official test vs train + tier 3,933,23.0439,90.3537,96.3558,97.9636
+Official holdout vs train + tier 3,933,21.5434,90.4609,95.9271,98.3923

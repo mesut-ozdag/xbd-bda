@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using its data or scripts."
+title: "xbd-bda: search records, protocol codes and scripts for a review of the xBD/xView2 literature"
+type: dataset
+authors:
+  - family-names: Özdağ
+    given-names: Mesut
+    affiliation: "Department of Database, Network Design and Management, Vocational School of Information Technologies, Karabük University, Karabük, Türkiye"
+    email: mesut.ozdag@karabuk.edu.tr
+    orcid: "https://orcid.org/0009-0004-0726-3505"
+repository-code: https://github.com/mesut-ozdag/xbd-bda
+url: https://github.com/mesut-ozdag/xbd-bda
+license:
+  - MIT
+  - CC-BY-4.0

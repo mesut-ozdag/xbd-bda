@@ -1,0 +1,30 @@
+rid,decision,reason
+R0959,exclude,E1 not the xBD dataset (XBD = herbal decoction)
+R1357,exclude,E1 not the xBD dataset (XBD 173 compound)
+R1414,exclude,E1 not the xBD dataset (boiler design software)
+S0157,exclude,E1 not the xBD dataset
+R0950,exclude,E2 secondary study (review)
+R0308,exclude,E3 xBD source paper (pre-release)
+R1488,exclude,E3 xBD source paper (full release)
+R1370,exclude,E4 data or software record
+R1372,exclude,E4 data or software record
+R1373,exclude,E4 data or software record
+R1397,exclude,E4 data or software record
+R1508,exclude,E4 data or software record
+R1509,exclude,E4 data or software record
+R1517,exclude,E4 data or software record
+R1537,exclude,E4 data or software record
+R1395,exclude,E4 poster or slides
+R1361,exclude,E5 thesis
+R1441,exclude,E5 thesis
+R1447,exclude,E5 thesis
+R1474,exclude,E5 thesis
+R1475,exclude,E5 thesis
+R1486,exclude,E5 thesis
+R1491,exclude,E5 thesis
+R1522,exclude,E5 thesis
+R1493,exclude,E6 preprint of R0793
+R1288,exclude,E6 earlier version of R1435
+R1320,exclude,E7 xBD named but not used in experiments
+R0721,exclude,E7 xBD named but not used in experiments
+S0457,exclude,E6 duplicate of R0772
