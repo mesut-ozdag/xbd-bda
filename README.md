@@ -1,5 +1,7 @@
 # xbd-bda
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25609634.svg)](https://doi.org/10.5281/zenodo.25609634)
+
 Search records, screening decisions, protocol codes and scripts for the review
 
 > *Building damage assessment with the xBD/xView2 dataset: a review with bidirectional snowballing and an audit of evaluation protocols*
@@ -7,6 +9,12 @@ Search records, screening decisions, protocol codes and scripts for the review
 Mesut Özdağ · Karabük University · [ORCID](https://orcid.org/0009-0004-0726-3505) · [Repository](https://github.com/mesut-ozdag/xbd-bda)
 
 The 24 December 2026 snapshot contains 967 screening records, 324 included studies and 166 included full-text protocol assessments. The author verified the screening decisions and protocol codes. See [the protocol](docs/protocol.md) for the distinction between screening, full-text assessment and topic labels.
+
+## Citation
+
+If you use this replication package, please cite:
+
+Özdağ, M. (2026). *xbd-bda: search records, protocol codes and scripts for a review of the xBD/xView2 literature* (Version v1.0.1) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25609635](https://doi.org/10.5281/zenodo.25609635)
 
 ## Contents
 
